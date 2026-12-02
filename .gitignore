@@ -1,0 +1,4 @@
+projetos/*/saida/
+__pycache__/
+*.pyc
+.claude/settings.local.json

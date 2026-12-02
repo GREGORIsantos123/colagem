@@ -1,0 +1,57 @@
+bag_0	File:Opened bag of Ruffles All Dressed potato chips (cropped).jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips_(cropped).jpg
+bag_1	File:Bag of potato chips Steven Universe.png	CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:Bag_of_potato_chips_Steven_Universe.png
+bag_2	File:Opened bag of Ruffles All Dressed potato chips.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips.jpg
+bowl_0	File:Bowl of Terra Chips.jpg	CC BY 2.0	https://commons.wikimedia.org/wiki/File:Bowl_of_Terra_Chips.jpg
+bowl_1	File:Chips in a bowl at a party.JPG	CC0	https://commons.wikimedia.org/wiki/File:Chips_in_a_bowl_at_a_party.JPG
+bowl_2	File:Chips in a bowl at a party on a green tablecloth.JPG	CC0	https://commons.wikimedia.org/wiki/File:Chips_in_a_bowl_at_a_party_on_a_green_tablecloth.JPG
+crown_0	File:Die britischen Royal Crown Jewels.png	Public domain	https://commons.wikimedia.org/wiki/File:Die_britischen_Royal_Crown_Jewels.png
+crown_1	File:Crown jewels of Serbia.jpg	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Crown_jewels_of_Serbia.jpg
+crown_2	File:Crown Jewels of Austria.jpg	CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:Crown_Jewels_of_Austria.jpg
+hand_2	File:Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury Capsule - DPLA - 2cf63f2c1265b620e70073f454aaac24.jpg	Public domain	https://commons.wikimedia.org/wiki/File:Photograph_of_Ham_the_Chimpanzee_Reaching_for_an_Apple_after_Landing_Safely_inside_a_Mercury_Capsule_-_DPLA_-_2cf63f2c1265b620e70073f454aaac24.jpg
+balloons_0	File:2006 Ojiya balloon festival night 004.jpg	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_night_004.jpg
+balloons_1	File:Balloon on a children's birthday party.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Balloon_on_a_children%27s_birthday_party.jpg
+balloons_2	File:Half-deflated toy balloon 2017 Aug 02 (1390).jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Half-deflated_toy_balloon_2017_Aug_02_(1390).jpg
+party_0	File:Deacon John at the Cosimo at 100 Birthday Party.jpg	CC BY 4.0	https://commons.wikimedia.org/wiki/File:Deacon_John_at_the_Cosimo_at_100_Birthday_Party.jpg
+apple_0	File:Wet apple isolated on white.jpg	CC BY 2.0	https://commons.wikimedia.org/wiki/File:Wet_apple_isolated_on_white.jpg
+apple_1	File:Monochrome hand reaches for red apple.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Monochrome_hand_reaches_for_red_apple.jpg
+apple_2	File:Red delicious and cross section.jpg	GFDL 1.2	https://commons.wikimedia.org/wiki/File:Red_delicious_and_cross_section.jpg
+carrot_0	File:Applied and economic botany for students in technical and agricultural schools, pharmaceutical and medical colleges, for chemists, food analysts and for those engaged in the morphological and (19558533618).jpg	No restrictions	https://commons.wikimedia.org/wiki/File:Applied_and_economic_botany_for_students_in_technical_and_agricultural_schools,_pharmaceutical_and_medical_colleges,_for_chemists,_food_analysts_and_for_those_engaged_in_the_morphological_and_(19558533618).jpg
+almond_0	File:Almonds - in shell, shell cracked open, shelled, blanched.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg
+almond_1	File:Almond with two kernels.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Almond_with_two_kernels.jpg
+almond_2	File:Almond shell.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Almond_shell.jpg
+nuts_0	File:Liat Portal for Foodie Disorder - Mixed nuts and dried fruit.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Mixed_nuts_and_dried_fruit.jpg
+nuts_1	File:Mixed nuts bowl.jpg	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Mixed_nuts_bowl.jpg
+nuts_2	File:Liat Portal for Foodie Disorder - Mixed nuts and dried cranberries.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Mixed_nuts_and_dried_cranberries.jpg
+shelf_0	File:Extra (Coop supermarket) Bergen Storsenter Norway 2017-11-16 snacks aisle distorted panorama.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Extra_(Coop_supermarket)_Bergen_Storsenter_Norway_2017-11-16_snacks_aisle_distorted_panorama.jpg
+shelf_1	File:Aisle for snack food (chips, pop corn, etc.) in Spar Supermarket in Tjøme, Norway 2017-12-05 01.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Aisle_for_snack_food_(chips,_pop_corn,_etc.)_in_Spar_Supermarket_in_Tj%C3%B8me,_Norway_2017-12-05_01.jpg
+shelf_2	File:Extra (Coop supermarket) Bergen Storsenter Norway 2017-11-16 snacks aisle.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Extra_(Coop_supermarket)_Bergen_Storsenter_Norway_2017-11-16_snacks_aisle.jpg
+woman_0	File:A reform. (BM 1868,0808.12296).jpg	Public domain	https://commons.wikimedia.org/wiki/File:A_reform._(BM_1868,0808.12296).jpg
+woman_1	File:American bee journal (1881) (17924900618).jpg	No restrictions	https://commons.wikimedia.org/wiki/File:American_bee_journal_(1881)_(17924900618).jpg
+woman_2	File:American bee journal (1881) (18113848711).jpg	No restrictions	https://commons.wikimedia.org/wiki/File:American_bee_journal_(1881)_(18113848711).jpg
+trash_0	File:Waste collection in Munich 01.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Waste_collection_in_Munich_01.jpg
+trash_1	File:Raccoon in a garbage can in Prospect Park (72564).jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Raccoon_in_a_garbage_can_in_Prospect_Park_(72564).jpg
+trash_2	File:Waste container, Herzliya.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Waste_container,_Herzliya.jpg
+chip_0	File:2020-09-29 21 14 57 A single Utz Ripples Original Potato Chip in the Dulles section of Sterling, Loudoun County, Virginia.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:2020-09-29_21_14_57_A_single_Utz_Ripples_Original_Potato_Chip_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg
+carrot2_1	File:Vegetable-Carrot-Bundle-wStalks.jpg	Public domain	https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg
+dance_0	File:Nigeria (6850954133).jpg	CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:Nigeria_(6850954133).jpg
+dance_1	File:Multicultural Festival 2012 (6850952247).jpg	CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:Multicultural_Festival_2012_(6850952247).jpg
+dance_2	File:East 98th Street, Glenville, Cleveland, OH (27971697537).jpg	CC0	https://commons.wikimedia.org/wiki/File:East_98th_Street,_Glenville,_Cleveland,_OH_(27971697537).jpg
+handbw_0	File:Female black and male white hand (holding, adult).jpg	CC BY 2.0 de	https://commons.wikimedia.org/wiki/File:Female_black_and_male_white_hand_(holding,_adult).jpg
+handbw_2	File:Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg	Public domain	https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg
+chickpea_0	File:India - Varanasi green peas - 2714.jpg	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:India_-_Varanasi_green_peas_-_2714.jpg
+chickpea_1	File:Ordinary chickpeas in a ceramic bowl.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg
+chickpea_2	File:Sa-whitegreen-chickpea.jpg	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Sa-whitegreen-chickpea.jpg
+granola_0	File:Granola bar in West Bengal, India, photographed by Billjones94 (Yogabrata Chakraborty) on November 4, 2023.jpg	CC0	https://commons.wikimedia.org/wiki/File:Granola_bar_in_West_Bengal,_India,_photographed_by_Billjones94_(Yogabrata_Chakraborty)_on_November_4,_2023.jpg
+granola_2	File:Vegan Granola Bar (3458591198).jpg	CC BY 2.0	https://commons.wikimedia.org/wiki/File:Vegan_Granola_Bar_(3458591198).jpg
+doritos_1	File:NFL Draft Swag Bag Swag (5668488092).jpg	CC BY 2.0	https://commons.wikimedia.org/wiki/File:NFL_Draft_Swag_Bag_Swag_(5668488092).jpg
+doritos_2	File:Subway Chicken Teriyaki full meal.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Subway_Chicken_Teriyaki_full_meal.jpg
+cheetos_0	File:Grocery bag of junk foods.jpg	Public domain	https://commons.wikimedia.org/wiki/File:Grocery_bag_of_junk_foods.jpg
+cheetos_1	File:Lori Wilson Park - Flickr - Rusty Clark (55).jpg	CC BY 2.0	https://commons.wikimedia.org/wiki/File:Lori_Wilson_Park_-_Flickr_-_Rusty_Clark_(55).jpg
+ruffles_0	File:Opened bag of Ruffles All Dressed potato chips.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips.jpg
+ruffles_1	File:Opened bag of Ruffles All Dressed potato chips (cropped).jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips_(cropped).jpg
+ruffles_3	File:Little pink bag (114538487).jpg	CC BY 2.0	https://commons.wikimedia.org/wiki/File:Little_pink_bag_(114538487).jpg
+pringles_0	File:Fred Baur.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Fred_Baur.jpg
+pringles_1	File:Pringles Can Antenna Wifi (106601670).jpg	CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:Pringles_Can_Antenna_Wifi_(106601670).jpg
+pringles_2	File:Pringles-165g-to-134g.jpg	CC0	https://commons.wikimedia.org/wiki/File:Pringles-165g-to-134g.jpg
+pringles_3	File:Pringles and Cuvee.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Pringles_and_Cuvee.jpg
+fandangos_1	File:São José do Almeida (December 2024) 173.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:S%C3%A3o_Jos%C3%A9_do_Almeida_(December_2024)_173.jpg
